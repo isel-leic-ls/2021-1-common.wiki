@@ -1,7 +1,7 @@
 Perform the following operations **only once** for each group:
 
 1. Clone the group's repository - `git clone <group-repo-url>`.
-1. Add a remote pointing to the `common` repo - `git remote add common https://github.com/isel-leic-ls/1920-2-common.git`.
+1. Add a remote pointing to the `common` repo - `git remote add common https://github.com/isel-leic-ls/2021-1-common.git`.
 1. Pull the contents from the `common` repo - `git pull common master`.
 1. Remove the current content of `README.me` and add the number and name of each group member (use the markdown format).
 1. Create a commit containing those changes.
