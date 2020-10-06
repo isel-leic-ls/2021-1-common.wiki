@@ -10,4 +10,3 @@
 
 [E-Learning Guidelines](e-learning-guidelines)
 
-[Phase 0](phase-0)
