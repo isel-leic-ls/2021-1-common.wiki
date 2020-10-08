@@ -7,7 +7,7 @@ Example:
 * g03 - davidbrazuna, rsa2999
 
 * g04 - MarcoFSBorges, Firight, DefeatedNamer
-
+* g05 - Patricio08, RodrigoBeiraoCardoso
 
 * g07 - luisplduarte, beatrizctgoncalves, rappdl
 
