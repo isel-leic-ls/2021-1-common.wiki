@@ -3,4 +3,6 @@ Example:
 
 * g00 - username1, username2, username3
 
+* g04 - MarcoFSBorges, Firight, DefeatedNamer
+
 
