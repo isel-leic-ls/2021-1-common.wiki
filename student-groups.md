@@ -3,11 +3,9 @@ Example:
 
 * g00 - username1, username2, username3
 * g01 - miguelbdourado, Herooyyy, diogotcunha
-
+* g02 - SandroMarques46, GoncaloP99, BartDuck
 * g03 - davidbrazuna, rsa2999
-
 * g04 - MarcoFSBorges, Firight, DefeatedNamer
 * g05 - Patricio08, RodrigoBeiraoCardoso
-
 * g07 - luisplduarte, beatrizctgoncalves, rappdl
 
