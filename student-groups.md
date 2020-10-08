@@ -4,7 +4,7 @@ Example:
 * g00 - username1, username2, username3
 * g01 - miguelbdourado, Herooyyy, diogotcunha
 
-* g03 - davidbrazuna
+* g03 - davidbrazuna, rsa2999
 
 * g04 - MarcoFSBorges, Firight, DefeatedNamer
 
