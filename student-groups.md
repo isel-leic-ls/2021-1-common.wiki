@@ -8,4 +8,4 @@ Example:
 * g04 - MarcoFSBorges, Firight, DefeatedNamer
 * g05 - Patricio08, RodrigoBeiraoCardoso
 * g07 - luisplduarte, beatrizctgoncalves, rappdl
-* g08 - tiagompconceicao, DanielProgramador, laruibasar
+* g08 - tiagompconceicao, SHADOWKING94, laruibasar
