@@ -7,3 +7,5 @@ Example:
 * g04 - MarcoFSBorges, Firight, DefeatedNamer
 
 
+* g07 - luisplduarte, beatrizctgoncalves, rappdl
+
