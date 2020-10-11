@@ -12,3 +12,4 @@ Example:
 * g09 - diogocardosop, P0POV
 * g10 - sofycosta, jtiagord, 46112Tiago
 * g11 - bmmc15, cmsabreu, Flameronas
+* g12 - FernasFragas, cotinhalol  
