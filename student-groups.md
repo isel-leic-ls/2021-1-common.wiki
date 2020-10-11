@@ -8,7 +8,7 @@ Example:
 * g03 - davidbrazuna, rsa2999, jimonteiro
 * g04 - MarcoFSBorges, Firight, DefeatedNamer
 * g05 - Patricio08, RodrigoBeiraoCardoso
-* g06 -
+* g06 - FredericoCunha, JoaoBalsinha, TiagoPilaro
 * g07 - luisplduarte, beatrizctgoncalves, rappdl
 * g08 - tiagompconceicao, SHADOWKING94, laruibasar
 * g09 - diogocardosop, P0POV
