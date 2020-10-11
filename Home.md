@@ -10,3 +10,9 @@
 
 [E-Learning Guidelines](e-learning-guidelines)
 
+[JDBC Notes](JDBC)
+
+---
+
+[Phase 0](phase0)
+
