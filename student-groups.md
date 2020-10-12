@@ -15,4 +15,5 @@ Example:
 * g10 - sofycosta, jtiagord, 46112Tiago
 * g11 - bmmc15, cmsabreu, Flameronas
 * g12 - FernasFragas, cotinhalol  
-* g13 - JosuePatatas, ematias
+* g13 - JosuePatatas, ematias, RicardoHRodrigues
+
