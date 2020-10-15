@@ -6,7 +6,6 @@ The [JDBC specification](https://download.oracle.com/otndocs/jcp/jdbc-4_2-mrel2-
 interface for programmatic access to relational databases using the Java programming language.
 
 Implementations of this interface are typically provided by RDBMS manufacturers, in the form of JAR files.
-For example, the `sqljdbc4.jar` file, present in the `/vendor/main` folder, contains the JDBC implementation for interacting with SQL Server.
 
 ## Concepts
 
