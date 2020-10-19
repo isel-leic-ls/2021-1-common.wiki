@@ -96,6 +96,7 @@ This rating information include:
   * `average` - two possible values:
     *  `highest`- movies with the highest average ratings
     *  `lowest`- movies with the lowest average ratings
+  * `min` - minimum number of votes
 
 ### Other
 
