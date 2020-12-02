@@ -32,8 +32,8 @@ For instance, the document returned on a successful `GET` to `/users/{uid}` must
 * The `/tops/ratings` representation in this phase must list the five movies with the highest raking average 
 
 
-![Link graph](https://docs.google.com/drawings/d/e/2PACX-1vTcEGIk706CNddluijJY7q-Py8971h99MYmUnE8AuDa0jFZeNqguu2Ea_yxZ1YMDjauzq99GczGx7JT/pub?w=1979&h=1190)
-(Click [here](https://docs.google.com/drawings/d/e/2PACX-1vTcEGIk706CNddluijJY7q-Py8971h99MYmUnE8AuDa0jFZeNqguu2Ea_yxZ1YMDjauzq99GczGx7JT/pub?w=1979&h=1190) for a bigger picture)
+![Link graph](https://docs.google.com/drawings/d/e/2PACX-1vTcEGIk706CNddluijJY7q-Py8971h99MYmUnE8AuDa0jFZeNqguu2Ea_yxZ1YMDjauzq99GczGx7JT/pub?w=1792&h=823)
+(Click [here](https://docs.google.com/drawings/d/e/2PACX-1vTcEGIk706CNddluijJY7q-Py8971h99MYmUnE8AuDa0jFZeNqguu2Ea_yxZ1YMDjauzq99GczGx7JT/pub?w=1792&h=823) for a bigger picture)
 
 
 ## Delivery
