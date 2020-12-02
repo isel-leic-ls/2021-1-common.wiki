@@ -27,8 +27,13 @@ For instance, the document returned on a successful `GET` to `/users/{uid}` must
 
 * All the representations must include a link to the root (home) representation.
 
-![Link graph]()
-(Click [here]() for a bigger picture)
+* The `/movies` representation must support paging with a page size of 5.
+
+* The `/tops/ratings` representation in this phase must list the five movies with the highest raking average 
+
+
+![Link graph](https://docs.google.com/drawings/d/e/2PACX-1vTcEGIk706CNddluijJY7q-Py8971h99MYmUnE8AuDa0jFZeNqguu2Ea_yxZ1YMDjauzq99GczGx7JT/pub?w=1979&h=1190)
+(Click [here](https://docs.google.com/drawings/d/e/2PACX-1vTcEGIk706CNddluijJY7q-Py8971h99MYmUnE8AuDa0jFZeNqguu2Ea_yxZ1YMDjauzq99GczGx7JT/pub?w=1979&h=1190) for a bigger picture)
 
 
 ## Delivery
