@@ -22,6 +22,6 @@
 
 [Demonstration](Demonstration)
 
-[Evaluation Rules](Regras-para-entrega-da-Avaliação-Individual)
+[Evaluation Rules](Regras-para-entrega-da-Avaliação-Individual)(Portuguese)
 
 
