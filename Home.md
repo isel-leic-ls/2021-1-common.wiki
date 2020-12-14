@@ -20,6 +20,8 @@
 
 [Phase 2](phase-2)
 
+[Phase 3](phase-3)
+
 [Demonstration](Demonstration)
 
 [Evaluation Rules](Regras-para-entrega-da-Avaliação-Individual)(Portuguese)
