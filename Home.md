@@ -22,6 +22,8 @@
 
 [Phase 3](phase-3)
 
+[Phase 4](phase-4)
+
 [Demonstration](Demonstration)
 
 [Evaluation Rules](Regras-para-entrega-da-Avaliação-Individual)(Portuguese)
