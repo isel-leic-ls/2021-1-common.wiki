@@ -8,4 +8,4 @@ A entrega da resolução da ficha deve ser realizada através da criação (e pu
 * git commit -am "eval1"
 * git push origin eval1-\<number>
 
-As respostas às questões teóricas devem ser feitas em ficheiros markdown separados e devem ficar na directoria raíz do repositório.
+As respostas às questões teóricas devem ser feitas em ficheiros separados e devem ficar na directoria raíz do repositório.
